@@ -57,6 +57,13 @@ python eval/evaluate.py                   # similarity-threshold sanity check ->
 - `eval/` — threshold / false-positive analysis
 - `docs/` — case worksheet, architecture, ethics & consent, evaluation, AI usage log
 
+## AI assistance
+This project was built in a working session between the student (Aiman Ahmed) and Claude, an AI
+agent made by Anthropic. Claude helped choose the project, wrote the first version of the code,
+tests, fixture generator and documentation, and pushed it to this repository. The student chose the
+project and scope, supplied the consented photos used for the demo, and reviewed and ran the
+results. See `docs/05_ai_usage_log.md` for details.
+
 ## Important
 Educational prototype. Similarity is a lead for human review, not proof of identity. Use only
 consenting participants or synthetic images. Scope is limited to the analyst-approved allowlist;
