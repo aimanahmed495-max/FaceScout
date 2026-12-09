@@ -55,7 +55,7 @@ python eval/evaluate.py                   # similarity-threshold sanity check ->
 - `fixtures/` — fixture generator + seed list (generated images are NOT shipped; see docs/03)
 - `tests/` — acceptance tests mirroring the capstone's minimum tests
 - `eval/` — threshold / false-positive analysis
-- `docs/` — case worksheet, architecture, ethics & consent, evaluation
+- `docs/` — case worksheet, architecture, ethics & consent, evaluation, AI usage log
 
 ## Important
 Educational prototype. Similarity is a lead for human review, not proof of identity. Use only
