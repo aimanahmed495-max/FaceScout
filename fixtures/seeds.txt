@@ -1,0 +1,12 @@
+# Approved seed URLs for case FS-2026-001 (local fixture host only).
+# 10 entries: 1 fake search-result page, 7 gallery directories, 1 dead link, 1 off-scope host.
+http://localhost:8765/search_results.html
+http://localhost:8765/gallery/event1/
+http://localhost:8765/gallery/event2/
+http://localhost:8765/gallery/event3/
+http://localhost:8765/gallery/event4/
+http://localhost:8765/gallery/event5/
+http://localhost:8765/gallery/event6/
+http://localhost:8765/gallery/event7/
+http://localhost:8765/gallery/event8/
+http://not-approved.example/gallery/
