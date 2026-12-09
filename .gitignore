@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+output/assets/
+output/annotated/
+output/*.db
+output/report.html
+fixtures/site/
+fixtures/reference/
